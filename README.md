@@ -229,9 +229,6 @@ ECP-Bench is built from publicly available research datasets and official APIs: 
 
 ## Citation
 
-<details>
-<summary>BibTeX and contact</summary>
-
 If you find this repository relevant or useful to your research, please consider citing our paper:
 
 ```bibtex
@@ -244,6 +241,6 @@ If you find this repository relevant or useful to your research, please consider
 }
 ```
 
-For questions or issues, please open an issue/PR or reach out to the corresponding author, Zhao Wang (**zhao.wang@sony.com**).
+## Contact
 
-</details>
+For questions or issues, please open an issue/PR or reach out to the corresponding author, Zhao Wang (**zhao.wang@sony.com**).
