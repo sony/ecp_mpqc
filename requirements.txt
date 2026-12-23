@@ -1,0 +1,10 @@
+# Fine-tuning and evaluation environment (Python 3.10+).
+# vLLM is served from a separate environment: pip install vllm
+torch
+transformers
+safetensors
+huggingface_hub
+ms-swift==4.1.1
+wandb
+openai
+google-genai

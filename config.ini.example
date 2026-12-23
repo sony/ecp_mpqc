@@ -1,0 +1,11 @@
+# Copy to config.ini (same directory) and fill in your own keys.
+# config.ini itself must NEVER be committed to version control.
+
+# Azure OpenAI, used by evaluation/eval_gpt5.py
+OPENAI_API_KEY=
+OPENAI_ENDPOINT=
+OPENAI_DEPLOY_NAME=gpt-5.5
+OPENAI_API_VERSION=2025-04-01-preview
+
+# Google Gemini, used by evaluation/eval_gemini_batch.py
+GEMINI_API_KEY=

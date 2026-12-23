@@ -1,0 +1,19 @@
+# API keys: never commit
+config.ini
+
+# Benchmark data and run outputs
+data/
+output/
+wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
