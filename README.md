@@ -3,7 +3,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2609.22150-b31b1b.svg)](https://arxiv.org/abs/2609.22150)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 
-Official implementation of **ECP-Bench**, from the paper *ECP-Bench: Benchmarking and Learning Entertainment Content Promotion with Foundation Models* by Hyomin Kim\*, Bowen Chen\*, Jin Huang\*, Zhao Wang, Qiaozhu Mei, and Shingo Takamatsu (\* equal contribution).
+Official implementation of **ECP-Bench**, from the paper *ECP-Bench: Benchmarking and Learning Entertainment Content Promotion with Foundation Models* by Hyomin Kim\*, Bowen Chen\*, Jin Huang\*, Zhao Wang†, Qiaozhu Mei, and Shingo Takamatsu (\* equal contribution, † corresponding author).
 
 This work was conducted as part of a joint research program between **Sony Group Corporation** and the **University of Michigan**.
 
@@ -244,6 +244,6 @@ If you find this repository relevant or useful to your research, please consider
 }
 ```
 
-For questions or issues, please open an issue/PR or reach out to **zhao.wang@sony.com**.
+For questions or issues, please open an issue/PR or reach out to the corresponding author, Zhao Wang (**zhao.wang@sony.com**).
 
 </details>
